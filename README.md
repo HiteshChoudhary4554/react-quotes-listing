@@ -2,6 +2,10 @@
 
 A React app that lists quotes fetched from FreeAPI.
 
+## Live Link
+
+https://react-quotes-listing.vercel.app/
+
 ## Tech stack
 
 React 19, Vite, Fetch API, FreeAPI
@@ -24,10 +28,7 @@ React 19, Vite, Fetch API, FreeAPI
 You need Node.js 22.13+ and pnpm.
 
 ```bash
-git clone https://github.com/HiteshChoudhary4554/Quotes-Listing-Application.git
+git clone [https://github.com/HiteshChoudhary4554/Quotes-Listing-Application.git](https://github.com/HiteshChoudhary4554/Quotes-Listing-Application.git)
 cd Quotes-Listing-Application
 pnpm install
 pnpm dev
-```
-
-Open http://localhost:5173
